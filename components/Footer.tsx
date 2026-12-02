@@ -71,7 +71,6 @@ export default function Footer() {
           <span className="footer__copy">
             &copy; {year} · {site.name} · {site.location}
           </span>
-          <span className="footer__built">Built with Next.js, GSAP &amp; Lenis</span>
           <a href="#top" className="to-top" data-magnetic="0.4">
             <span className="to-top__inner" data-magnetic-inner>
               Back to top
